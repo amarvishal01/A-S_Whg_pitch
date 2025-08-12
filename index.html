@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Unsere Wohnungsbewerbung</title>
-  <meta name="description" content="Eine herzliche und persönliche Vorstellung von Amar Vishal & Partnerin." />
+  <title>Meine Wohnungsbewerbung</title>
+  <meta name="description" content="Herzliche, professionelle Wohnungsbewerbung von Amar – zuverlässig, respektvoll und langfristig interessiert." />
   <style>
     :root{
       --primary:#005bb5;
@@ -44,11 +44,13 @@
     .card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px}
     .grid{display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
     .col-4{grid-column:span 4}
+    .col-5{grid-column:span 5}
     .col-6{grid-column:span 6}
+    .col-7{grid-column:span 7}
     .col-8{grid-column:span 8}
     .col-12{grid-column:span 12}
     @media (max-width:900px){
-      .col-4,.col-6,.col-8,.col-12{grid-column:span 12}
+      .col-4,.col-5,.col-6,.col-7,.col-8,.col-12{grid-column:span 12}
       .p1,.p2,.p3{font-size:8rem}
       .hero{min-height: auto; padding: 80px 0;}
     }
@@ -60,59 +62,66 @@
     .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
     .accent{color:var(--accent)}
     .tiny{opacity:.8;font-size:12px}
+    .facts dt{opacity:.85}
+    .facts dd{margin:2px 0 10px 0}
   </style>
 </head>
 <body>
-  <!-- 
+  <!--
     ==================================================================
-    CONFIGURATION JSON 
-    Alle Texte sind hier zentral gespeichert.
+    CONFIGURATION JSON — alle Texte sind hier zentral gespeichert.
     ==================================================================
   -->
   <script id="site-config" type="application/json">
   {
     "meta": {
-      "title": "Unsere Bewerbung für ein neues Zuhause",
-      "subtitle": "Wir möchten uns von Herzen vorstellen und Ihnen zeigen, warum Ihr Mietobjekt bei uns in den besten Händen wäre.",
+      "title": "Meine Wohnungsbewerbung",
+      "subtitle": "Ich stelle mich herzlich vor – zuverlässig, rücksichtsvoll und langfristig interessiert.",
       "backgroundEffect": "particles-stars",
       "colorTheme": { "primary":"#005bb5", "secondary":"#ffffff", "accent":"#ffd700" }
     },
     "tenant": {
-      "names": "Amar Vishal & Partnerin",
-      "headline": "Ein harmonisches Zuhause und eine gute Nachbarschaft – das ist unser Wunsch.",
+      "name": "Amar",
+      "headline": "Ein ruhiges, gepflegtes Zuhause – dafür stehe ich mit Verantwortung und Verlässlichkeit.",
       "story": [
-        "Düsseldorf ist für uns längst zur Heimat geworden. Meine Partnerin lebt und arbeitet hier seit über 5 Jahren, und wir fühlen uns beide tief in der Stadt verwurzelt.",
-        "Als Schulgruppenleiterin liegt meiner Partnerin das Wohl von Menschen sehr am Herzen – eine Eigenschaft, die sie auch im Privaten lebt. Ich stehe kurz vor dem Abschluss meines Maschinenbau-Masters und dem direkten Einstieg ins Berufsleben, voller Tatendrang und mit einer sicheren Perspektive.",
-        "Unser gemeinsames, stabiles Nettoeinkommen von 4.000 € aus festen Anstellungen gibt Ihnen die Gewissheit, dass die Miete stets pünktlich und zuverlässig bei Ihnen eingeht. Mit meinem baldigen Berufseinstieg wird unsere finanzielle Basis sogar noch komfortabler.",
-        "Für uns ist eine Wohnung mehr als nur vier Wände. Es ist ein Ort des Friedens, der Geborgenheit und des Respekts. Wir sind ruhige, rücksichtsvolle Menschen, die größten Wert auf ein gepflegtes Umfeld und ein herzliches Miteinander in der Hausgemeinschaft legen.",
-        "Wir suchen nicht nur eine Wohnung, sondern ein langfristiges Zuhause. Ein Ort, an dem wir uns für viele Jahre wohlfühlen und zu einer positiven, vertrauensvollen Hausgemeinschaft beitragen können."
+        "Düsseldorf ist seit Jahren mein Lebensmittelpunkt. Beruflich bin ich im Engineering Sales tätig und schließe parallel meinen Master in Maschinenbau an der Hochschule Bochum ab.",
+        "Ich bringe die Eigenschaften mit, die sich jede Hausgemeinschaft wünscht: Respekt im Miteinander, Ruhe, Ordnungssinn und ein aufmerksamer Umgang mit dem Eigentum anderer.",
+        "Finanzielle Zuverlässigkeit ist für mich selbstverständlich: Nachweise (Schufa, Einkommens- bzw. Beschäftigungsnachweis) sind vorbereitet; die Miete richte ich per Dauerauftrag ein.",
+        "Mir ist ein langfristiges Mietverhältnis wichtig. Ich suche nicht nur vier Wände, sondern einen Ort, an dem ich mich einbringe, Rücksicht nehme und über Jahre hinweg Verantwortung übernehme.",
+        "Als technikaffiner, strukturierter Mensch halte ich Hausordnung, Ruhezeiten und Sauberkeit ohne Kompromisse ein – freundlich im Ton, verbindlich in der Sache."
       ],
       "hooks": {
         "trust": [
-          "Offenheit und größte Verlässlichkeit",
-          "Feste Verwurzelung in Düsseldorf",
-          "Wir sind herzliche und ruhige Nachbarn"
+          "Offen, zuverlässig, pünktlich – Zusagen halte ich ein",
+          "Sorgfältiger Umgang mit Wohnung und Gemeinschaftseigentum",
+          "Transparent in Kommunikation und Unterlagen"
         ],
         "stability": [
-          "Gesicherte Einkommen mit Wachstumsperspektive",
-          "Mietzahlungen sind für uns eine Selbstverständlichkeit",
-          "Wir behandeln Ihr Eigentum mit größter Sorgfalt"
+          "Berufstätig im Engineering Sales (mit technischer Qualifikation)",
+          "Nachweise zu Bonität und Beschäftigung liegen bereit",
+          "Mietzahlung per Dauerauftrag – planbar und fristgerecht"
         ],
         "fit": [
-          "Zentrale Lagen ideal für unseren Alltag",
-          "Ein wundervolles Nest für zwei Personen",
-          "Anpassungsfähig und flexibel"
+          "Ruhiger Einzelmieter – ideal für ein gepflegtes Haus",
+          "Langfristige Perspektive und verlässliche Erreichbarkeit",
+          "Gute Beziehung zur Nachbarschaft ist mir wichtig"
         ]
-      }
+      },
+      "facts": [
+        {"label":"Wohnort","value":"Düsseldorf"},
+        {"label":"Beschäftigung","value":"Engineering Sales (Technologie/Industrie)"},
+        {"label":"Studium","value":"M.Sc. Maschinenbau (Hochschule Bochum)"},
+        {"label":"Sprachen","value":"Deutsch (beruflich sicher), Englisch (sehr gut), Hindi (Muttersprache)"}
+      ]
     },
     "cta": {
-      "title": "Lernen Sie uns persönlich kennen",
+      "title": "Lernen Sie mich persönlich kennen",
       "contact": {
-        "name": "Amar Vishal",
+        "name": "Amar",
         "phone": "+49 152 5582 5941",
         "email": "amarvishal01@gmail.com"
       },
-      "footerNote": "Alle notwendigen Unterlagen wie Selbstauskunft, Schufa und Gehaltsnachweise haben wir bereits für Sie vorbereitet und senden sie Ihnen gerne umgehend zu."
+      "footerNote": "Selbstauskunft, SCHUFA und Beschäftigungs-/Einkommensnachweise sende ich Ihnen auf Wunsch umgehend zu."
     }
   }
   </script>
@@ -125,10 +134,11 @@
     <div class="parallax-layer p3">✦</div>
     <div class="hero-inner container">
       <span class="badge fade-up" data-reveal>Wohnungsbewerbung</span>
-      <h1 class="fade-up" data-reveal id="title">Unsere Geschichte</h1>
-      <p class="subtitle fade-up" data-reveal id="subtitle">Damit Ihre Wohnung in gute Hände kommt.</p>
+      <h1 class="fade-up" data-reveal id="title">Meine Geschichte</h1>
+      <p class="subtitle fade-up" data-reveal id="subtitle">Damit Ihre Wohnung in beste Hände kommt.</p>
       <div class="cta-row fade-up" data-reveal>
-        <a class="btn primary" href="#story">Über uns</a>
+        <a class="btn primary" href="#story">Über mich</a>
+        <a class="btn" href="#facts">Kurzprofil</a>
         <button class="btn" onclick="window.print()">Als PDF speichern</button>
       </div>
     </div>
@@ -137,23 +147,46 @@
   <main>
     <section id="story">
       <div class="container">
-        <h2 class="fade-up" data-reveal>Warum wir die richtigen Mieter für Sie sind</h2>
+        <h2 class="fade-up" data-reveal>Warum ich der passende Mieter bin</h2>
         <p class="lead fade-up" data-reveal id="tenantHeadline"></p>
 
         <div class="grid">
-          <div class="col-8">
+          <div class="col-7">
             <div class="card fade-up" data-reveal>
               <ul id="storyList"></ul>
             </div>
           </div>
-          <div class="col-4">
+          <div class="col-5">
             <div class="card fade-up" data-reveal>
               <div class="pill"><span>🤝</span><strong>Vertrauen & Verlässlichkeit</strong></div>
               <ul id="hooksTrust"></ul>
               <div class="pill" style="margin-top:10px;"><span>🌱</span><strong>Stabilität & Sicherheit</strong></div>
               <ul id="hooksStability"></ul>
-              <div class="pill" style="margin-top:10px;"><span>🎯</span><strong>Ideale Mieter</strong></div>
+              <div class="pill" style="margin-top:10px;"><span>🎯</span><strong>Gute Hausgemeinschaft</strong></div>
               <ul id="hooksFit"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="facts">
+      <div class="container">
+        <h2 class="fade-up" data-reveal>Kurzprofil</h2>
+        <div class="grid">
+          <div class="col-6">
+            <div class="card fade-up" data-reveal>
+              <dl class="facts" id="factsList"></dl>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card fade-up" data-reveal>
+              <p class="lead">Ich freue mich, Ihre Hausordnung und Erwartungen an Ruhe, Sauberkeit und Rücksichtnahme nicht nur zu erfüllen, sondern konsequent zu leben.</p>
+              <ul>
+                <li>Klare Kommunikation, schnelle Erreichbarkeit</li>
+                <li>Ordnung & Pflege der Wohnung sowie des Treppenhauses</li>
+                <li>Langfristige Mietabsicht – zuverlässige Planungssicherheit</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -162,11 +195,11 @@
 
     <section id="contact">
       <div class="container">
-        <h2 class="fade-up" data-reveal id="ctaTitle">Wir freuen uns auf Ihre Nachricht</h2>
+        <h2 class="fade-up" data-reveal id="ctaTitle">Ich freue mich auf Ihre Nachricht</h2>
         <div class="grid">
           <div class="col-6">
             <div class="card fade-up" data-reveal>
-              <p class="lead">Wir würden uns sehr freuen, von Ihnen zu hören und uns persönlich bei einer Besichtigung vorzustellen.</p>
+              <p class="lead">Gern stelle ich mich bei einer Besichtigung persönlich vor.</p>
               <p><strong class="accent" id="cName"></strong><br/>
               <a id="cPhone"></a><br/>
               <a id="cEmail"></a></p>
@@ -175,7 +208,7 @@
           </div>
           <div class="col-6">
             <div class="card fade-up" data-reveal>
-              <p>Sie können diese Seite ganz einfach als PDF speichern, um sie offline zu lesen.</p>
+              <p>Diese Seite können Sie als PDF speichern oder ausdrucken.</p>
               <p class="tiny">Nutzen Sie dafür den Button oben oder die Druckfunktion Ihres Browsers (<em>Datei → Drucken → Als PDF speichern</em>).</p>
             </div>
           </div>
@@ -186,7 +219,7 @@
 
   <footer>
     <div class="container">
-      <p>© <span id="year"></span> Persönliche Wohnungsbewerbung, mit Sorgfalt erstellt von Amar Vishal.</p>
+      <p>© <span id="year"></span> Persönliche Wohnungsbewerbung, mit Sorgfalt erstellt von Amar.</p>
     </div>
   </footer>
 
@@ -220,7 +253,7 @@
 
         const fillList = (elementId, items) => {
             const el = document.getElementById(elementId);
-            el.innerHTML = ''; // Clear previous entries
+            el.innerHTML = '';
             if (!items || items.length === 0) return;
             items.forEach(item => {
                 const li = document.createElement('li');
@@ -231,6 +264,14 @@
         fillList('hooksTrust', t.hooks?.trust);
         fillList('hooksStability', t.hooks?.stability);
         fillList('hooksFit', t.hooks?.fit);
+
+        // --- Facts ---
+        const factsEl = document.getElementById('factsList');
+        factsEl.innerHTML = '';
+        (t.facts || []).forEach(({label, value}) => {
+          const dt = document.createElement('dt'); dt.textContent = label; factsEl.appendChild(dt);
+          const dd = document.createElement('dd'); dd.textContent = value; factsEl.appendChild(dd);
+        });
 
         // --- CTA / Contact ---
         const c = cfg.cta || {};
@@ -286,9 +327,6 @@
         });
       }
     }
-
-    let mx = w/2, my = h/2;
-    window.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; }, {passive:true});
 
     function step(){
       ctx.clearRect(0,0,w,h);
